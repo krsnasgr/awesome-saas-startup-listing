@@ -862,7 +862,7 @@ Explore also: [Tech / Startups](#tech-startups) · [Startup Directory](#startup-
 | [SaaSGrow](<https://saasgrow.app>) | Free | 63 | Dofollow |
 | [Launch Vault](<https://www.launchvault.dev>) | Free | 61 | Dofollow |
 | [TinyHunt](<https://tinyhunt.dev>) | Free | 54 | Dofollow |
-| [RankInPublic](<https://rankinpublic.xyz>) | Freemium | 52 | Dofollow |
+| [RankInPublic](<https://rankinpublic.xyz>) (Keyless Agent API `/api/agent/submit` & Remote MCP `/api/mcp`) | Free | 55 | Dofollow |
 | [ShipBoost](<https://shipboost.io>) | Freemium | 52 | Dofollow |
 | [Proofstories](<https://proofstories.io/directory>) | Free | 50 | Dofollow |
 | [ProductFame](<https://productfame.com>) | Freemium | 47 | Dofollow |
